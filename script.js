@@ -19,9 +19,9 @@
   camera.position.set(0, 0, 9);
 
   // Lights: blue from one side, purple from the other
-  scene.add(new THREE.AmbientLight(0x8890ff, 0.5));
-  var blue = new THREE.PointLight(0x3b82ff, 90, 40); blue.position.set(-5, 3, 5); scene.add(blue);
-  var purple = new THREE.PointLight(0x9b5cff, 90, 40); purple.position.set(5, -2, 5); scene.add(purple);
+  scene.add(new THREE.AmbientLight(0xa8bcff, 0.5));
+  var blue = new THREE.PointLight(0xffa51f, 90, 40); blue.position.set(-5, 3, 5); scene.add(blue);
+  var purple = new THREE.PointLight(0xff4d7d, 90, 40); purple.position.set(5, -2, 5); scene.add(purple);
   var white = new THREE.PointLight(0xffffff, 40, 40); white.position.set(0, 5, 6); scene.add(white);
 
   // Group holds everything so we can place it right of the text on wide screens
@@ -34,7 +34,7 @@
   s.lineTo(1.3, 1.4); s.lineTo(0.32, -1.5); s.lineTo(-0.32, -1.5); s.closePath();
   var geo = new THREE.ExtrudeGeometry(s, { depth: 0.4, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.08, bevelSegments: 3 });
   geo.center();
-  var metal = new THREE.MeshStandardMaterial({ color: 0xc9d2ff, metalness: 1, roughness: 0.22 });
+  var metal = new THREE.MeshStandardMaterial({ color: 0xf3c870, metalness: 1, roughness: 0.22 });
   var emblem = new THREE.Mesh(geo, metal);
   group.add(emblem);
 
@@ -48,8 +48,8 @@
     group.add(m);
     return m;
   }
-  var r1 = ring(2.6, 0x3b82ff, 1.25, 0.2);
-  var r2 = ring(3.1, 0x9b5cff, 1.0, -0.5);
+  var r1 = ring(2.6, 0xffa51f, 1.25, 0.2);
+  var r2 = ring(3.1, 0xff4d7d, 1.0, -0.5);
 
   // Size handling: emblem sits to the right on desktop, centred behind text on mobile
   function resize() {
@@ -126,7 +126,7 @@ document.querySelectorAll('[data-plan]').forEach(function (a) {
 /* ---------- 4. ENQUIRY FORM ----------
    IMPORTANT: there is no backend. This only builds an email (mailto) and opens
    the visitor's email app. Nothing is stored. Change YOUR_EMAIL below. */
-var YOUR_EMAIL = 'hello@vyrostudio.in';
+var YOUR_EMAIL = 'saichowdhary098@gmail.com';
 
 (function initForm() {
   var form = document.getElementById('enquiry');
