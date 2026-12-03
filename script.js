@@ -53,12 +53,12 @@
 
   // Size handling: emblem sits to the right on desktop, centred behind text on mobile
   function resize() {
-    var w = hero.clientWidth, h = hero.clientHeight;
+    var w = canvas.clientWidth || hero.clientWidth, h = canvas.clientHeight || hero.clientHeight;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
-    if (w > 860) { group.position.set(2.6, 0, 0); group.scale.setScalar(1); }
-    else { group.position.set(0, 1.2, -1); group.scale.setScalar(0.72); }
+    if (window.innerWidth > 860) { group.position.set(2.6, 0, 0); group.scale.setScalar(1); }
+    else { group.position.set(0, 0, 0); group.scale.setScalar(Math.min(0.9, w / 430)); }
   }
   window.addEventListener('resize', resize);
   resize();
